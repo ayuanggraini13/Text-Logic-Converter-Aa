@@ -48,16 +48,16 @@ How to :
 6. Contoh input : 
     - Titanic
 
-1️⃣ Huruf → Angka: 7 5 2 9 4 5 8
-2️⃣ Operasi Bergantian: 7 + 5 - 2 + 9 - 4 + 5 - 8 = 12
-3️⃣ Konversi Hasil ke Huruf Besar: A B E F I A B A B
-4️⃣ Huruf Baru (Langkah 4): A B E F I A B B E
-5️⃣ Huruf Akhir → Angka: 1 1 3 3 5 1 1 1 3
+1️ Huruf → Angka: 7 5 2 9 4 5 8
+2️ Operasi Bergantian: 7 + 5 - 2 + 9 - 4 + 5 - 8 = 12
+3️ Konversi Hasil ke Huruf Besar: A B E F I A B A B
+4️ Huruf Baru (Langkah 4): A B E F I A B B E
+5️ Huruf Akhir → Angka: 1 1 3 3 5 1 1 1 3
 
     - Avenger Endgame
     
-1️⃣ Huruf → Angka: 0 0 7 4 6 7 2 0 2 4 8 6 9 4 7
-2️⃣ Operasi Bergantian: 0 + 0 - 7 + 4 - 6 + 7 - 2 + 0 - 2 + 4 - 8 + 6 - 9 + 4 - 7 = -16
-3️⃣ Konversi Hasil ke Huruf Besar: A B E F I J A B
-4️⃣ Huruf Baru (Langkah 4): A B E F I J B E
-5️⃣ Huruf Akhir → Angka: 1 1 3 3 5 5 1 3
+1️ Huruf → Angka: 0 0 7 4 6 7 2 0 2 4 8 6 9 4 7
+2️ Operasi Bergantian: 0 + 0 - 7 + 4 - 6 + 7 - 2 + 0 - 2 + 4 - 8 + 6 - 9 + 4 - 7 = -16
+3️ Konversi Hasil ke Huruf Besar: A B E F I J A B
+4️ Huruf Baru (Langkah 4): A B E F I J B E
+5️ Huruf Akhir → Angka: 1 1 3 3 5 5 1 3
